@@ -1,0 +1,8 @@
+# Zugangsdaten und Daten des Servers – nie ins Repository
+auth/config.php
+speicher/*
+!speicher/.htaccess
+!speicher/README.md
+app/daten/*
+!app/daten/README.md
+*.bak
