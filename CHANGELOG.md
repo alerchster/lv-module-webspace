@@ -1,5 +1,10 @@
 # Änderungen
 
+## Stand 04.12.2026 – Lizenzangabe in den Technischen Programmbeschreibungen
+
+- Technische Programmbeschreibungen LV-Viewer, LV-digBtb, LV-Abrechner und LV-Gutschrift (deutsch und englisch): In „Copyright und Lizenzen“ steht jetzt **GNU AGPL-3.0-or-later** statt „proprietär“.
+- Dadurch verschieben sich ab Kapitel 7.3 einzelne Seiten; die Seitenzuordnung für Umschalt+F1 (`lib/lv-barrierefrei.js`) ist angepasst. Programmversionen unverändert.
+
 ## Stand 03.12.2026 – Beispieltexte neutral
 
 - LV-Viewer, Abnahmeprotokoll: Vorgabetext nennt den Auftraggeber allgemein („vom Auftraggeber beauftragte Baufirma“); Beispielzeilen, Platzhalter und Branding-Beispiel mit Musterdaten.

@@ -1,7 +1,7 @@
 // LV-digBtb mobil – Service Worker: hält das Programm am Gerät bereit, damit es auch ohne Netz startet.
-// Daten (Projekte, Fotos) liegen nicht hier, sondern im Gerätespeicher des Moduls. Version c0d471acb3
+// Daten (Projekte, Fotos) liegen nicht hier, sondern im Gerätespeicher des Moduls. Version a54c6d6516
 'use strict';
-const CACHE = 'lv-digbtb-mobil-c0d471acb3';
+const CACHE = 'lv-digbtb-mobil-a54c6d6516';
 const DATEIEN = [
  "lv-digbtb-mobil_100.html",
  "lv-digbtb-mobil.json",
@@ -11,7 +11,7 @@ const DATEIEN = [
  "lib/fonts/fonts.css",
  "lib/jszip-3.10.1.min.js",
  "lib/lv-austausch.js?v=27ffc80784",
- "lib/lv-barrierefrei.js?v=f7d653fb2a",
+ "lib/lv-barrierefrei.js?v=f8d2012a4e",
  "lib/lv-einstellungen.js?v=c9749c6637",
  "lib/lv-programmordner.js?v=555334d4bc",
  "lib/lv-sprache.js?v=5845a0052f",

@@ -1,6 +1,6 @@
 # LV-Module – Webspace
 
-LV-Viewer 5.15.0 · LV-digBtb 1.14.0 · LV-digBtb mobil 1.4.0 · LV-Abrechner 1.15.0 · LV-Gutschrift 1.11.0 · Stand 03.12.2026
+LV-Viewer 5.15.0 · LV-digBtb 1.14.0 · LV-digBtb mobil 1.4.0 · LV-Abrechner 1.15.0 · LV-Gutschrift 1.11.0 · Stand 04.12.2026
 
 Anmeldung mit Passwort und Microsoft Authenticator, Freischaltung durch den Administrator, Benutzergruppen mit Modulrechten (PHP 8.x, SQLite).
 Installation und Betrieb: [ANLEITUNG.md](ANLEITUNG.md). Dateiformate: [app/docs/Dateiformate.md](app/docs/Dateiformate.md). Änderungen: [CHANGELOG.md](CHANGELOG.md).

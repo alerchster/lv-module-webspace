@@ -6701,7 +6701,7 @@ function opDeckblattFreigeben() {
 }
 </script>
 <script src="lib/lv-sprache.js?v=5845a0052f"></script>
-<script src="lib/lv-barrierefrei.js?v=f7d653fb2a"></script>
+<script src="lib/lv-barrierefrei.js?v=f8d2012a4e"></script>
 <script>window.LV_AUSTAUSCH_MODUL = 'digbtb';</script>
 <script src="lib/lv-austausch.js?v=27ffc80784"></script>
 <script>
@@ -6922,7 +6922,7 @@ document.addEventListener('keydown', e => {
 <script>
 /* Ausgelagerte Programmteile (lib/lv-*.js) vorhanden und aktuell? */
 (function () {
-  var soll = {"lv-programmordner": "555334d4bc", "lv-einstellungen": "c9749c6637", "lv-sprache": "5845a0052f", "lv-barrierefrei": "f7d653fb2a", "lv-austausch": "27ffc80784"}, ist = window.LV_LIB || {}, f = [];
+  var soll = {"lv-programmordner": "555334d4bc", "lv-einstellungen": "c9749c6637", "lv-sprache": "5845a0052f", "lv-barrierefrei": "f8d2012a4e", "lv-austausch": "27ffc80784"}, ist = window.LV_LIB || {}, f = [];
   for (var k in soll) if (ist[k] !== soll[k]) f.push('lib/' + k + '.js');
   if (!f.length) { try { sessionStorage.removeItem('lv-lib-heilung'); } catch (x) {} return; }
   console.error('[LV] Programmdateien fehlen oder sind veraltet:', f.join(', '), 'gefunden:', JSON.stringify(ist), 'erwartet:', JSON.stringify(soll));
